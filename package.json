@@ -1,10 +1,10 @@
 {
-  "name": "datagovmy-mcp-server",
+  "name": "@iflow-mcp/manfye-datagovmy-mcp-server",
   "version": "0.1.3",
   "description": "A simple MCP server for crawling the data from datagovmy API.",
   "type": "module",
   "bin": {
-    "datagovmy-mcp-server": "./build/index.js"
+    "iflow-mcp-manfye-datagovmy-mcp-server": "./build/index.js"
   },
   "files": [
     "build",
@@ -13,8 +13,6 @@
   ],
   "scripts": {
     "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\"",
-    "prepare": "npm run build",
-    "prepublishOnly": "npm run build",
     "watch": "tsc --watch",
     "start": "node build/index.js",
     "inspector": "npx @modelcontextprotocol/inspector build/index.js",
